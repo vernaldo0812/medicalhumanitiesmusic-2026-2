@@ -19,7 +19,9 @@ Helfgott's illness narrative in Shine moves from restitution, collapses into cha
 
 In Shine, the richer the music becomes, the more the audience admires the performance and watches Helfgott from a step removed. In Sound of Metal, the sound thins out and finally disappears, so the audience feels Ruben's muffled, sealed-off world directly. In the end, a film that adds sound shows illness as something beautiful but leaves a distance, while a film that strips sound away gives up that beauty and brings the experience of illness closer to the viewer.
 
-At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1) to be played. I have listened to this song since my last year of high school. Whenever I was exhausted, I would put it on, and it helped me get through the hardest times. I would like to recommend this song to students preparing for exams who have a lot on their minds. If you listen to it when things are at their hardest, it will help you not look back in anger. ## My Funeral Music
+## My Funeral Music
+
+At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1) to be played. I have listened to this song since my last year of high school. Whenever I was exhausted, I would put it on, and it helped me get through the hardest times. I would like to recommend this song to students preparing for exams who have a lot on their minds. If you listen to it when things are at their hardest, it will help you not look back in anger.
 
 # 샤인
 
@@ -31,4 +33,6 @@ At my funeral, I would like Oasis's [「"Don't Look Back in Anger"」](https://w
 
 《샤인》에서는 음악이 풍성해질수록 관객이 연주에 감탄하며 한 발 떨어져 헬프갓을 바라보게 되지만, 《사운드 오브 메탈》에서는 소리가 줄어들다 사라지면서 관객이 루벤이 겪는 먹먹함을 직접 느끼게 된다. 결국 소리를 더하는 영화는 병을 아름답게 보여 주는 대신 거리감을 남기고, 소리를 덜어내는 영화는 아름다움을 내려놓는 대신 병의 경험을 관객 가까이로 끌어온다.
 
-내 장례식에서는 Oasis의 [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1)가 연주되었으면 좋겠다. 나는 이 곡을 고3 때부터 들었다. 지칠 때마다 들으며 가장 힘들었던 때를 버티게 해준 곡이다. 나는 걱정거리가 많은 수험생들에게 이 노래를 추천하고 싶다. 가장 힘들 때 들으면, 화 속에서 돌아보지 않도록 해 줄 것이다. ## 나의 장례식 음악
+## 나의 장례식 음악
+
+내 장례식에서는 Oasis의 [「"Don't Look Back in Anger"」](https://www.youtube.com/watch?v=cmpRLQZkTb8&list=RDcmpRLQZkTb8&start_radio=1)가 연주되었으면 좋겠다. 나는 이 곡을 고3 때부터 들었다. 지칠 때마다 들으며 가장 힘들었던 때를 버티게 해준 곡이다. 나는 걱정거리가 많은 수험생들에게 이 노래를 추천하고 싶다. 가장 힘들 때 들으면, 화 속에서 돌아보지 않도록 해 줄 것이다.
